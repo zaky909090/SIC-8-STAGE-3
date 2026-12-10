@@ -1,0 +1,25 @@
+[project]
+name = "tunanetra-iot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ynhaein", email = "ynhaein@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mediapipe>=1.3.0",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.2",
+    "pyserial>=3.5",
+    "python-docx>=1.2.0",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+tunanetra-iot = "tunanetra_iot:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

@@ -1,0 +1,35 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# PlatformIO
+.pio/
+.pioenvs/
+firmware/.pio/
+firmware/.pioenvs/
+
+# Streamlit / Python
+.streamlit/
+__pycache__/
+*.pyc
+# MediaPipe model re-downloadable (~8MB): landmarks.py fetches it if missing
+models/hand_landmarker.task
+
+# Private submission files — jangan pernah ter-push ke repo publik
+Laporan*.docx
+~$*
+generate_laporan.py
+Study Case Guideline Stage 3 - SIC 8 + LLM.pdf
+IMG_*.jpg
+Screenshot*.png
+WhatsApp Image*.jpg
+docs/foto_testing_dashboard.jpg
+docs/foto_keseluruhan.jpg
+docs/dashboard_screenshot.jpg
