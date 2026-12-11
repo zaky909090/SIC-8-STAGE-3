@@ -18,8 +18,8 @@ import streamlit as st
 
 from tunanetra_iot.landmarks import create_landmarker, extract_features
 
-st.set_page_config(page_title="Tunanetra BISINDO", layout="wide")
-st.title("Tunanetra — Penerjemah BISINDO ke Teks")
+st.set_page_config(page_title="Tunarungu BISINDO", layout="wide")
+st.title("Tunarungu — Penerjemah BISINDO ke Teks")
 
 with st.sidebar:
     st.header("Sumber")
