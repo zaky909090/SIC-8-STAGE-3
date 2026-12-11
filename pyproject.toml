@@ -1,5 +1,5 @@
 [project]
-name = "tunanetra-iot"
+name = "tunarungu-iot"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.scripts]
-tunanetra-iot = "tunanetra_iot:main"
+tunarungu-iot = "tunarungu_iot:main"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]

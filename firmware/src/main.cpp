@@ -1,6 +1,6 @@
 #include <Arduino.h>
 
-// Tunanetra 1-LED actuator (freeze hardware: 1x LED hijau + 220R)
+// Tunarungu 1-LED actuator (freeze hardware: 1x LED hijau + 220R)
 // Wiring: D18 --[220R]--> kaki panjang LED (kabel putih), kaki pendek --> GND (kabel abu).
 // Protokol Serial 115200: A/1 = 1 kedip, B/2 = 2 kedip, C/3 = 3 kedip,
 // D/4 = 4 kedip, E/5 = 5 kedip, OFF/0 = mati.
@@ -34,7 +34,7 @@ void setup() {
   digitalWrite(LED, LOW);
   delay(400);
   Serial.println();
-  Serial.println("TUNANETRA 1-LED ACTUATOR READY (D18)");
+  Serial.println("TUNARUNGU 1-LED ACTUATOR READY (D18)");
   Serial.println("Kirim A/B/C via Serial (model BISINDO -> kedip LED).");
   // self-test: pola A, B, C berurutan biar terlihat di video
   show('A'); delay(400);

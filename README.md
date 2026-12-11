@@ -1,4 +1,4 @@
-# Tunanetra — Penerjemah BISINDO ke Teks (SIC 8 Stage 3)
+# BisindoLens — Penerjemah BISINDO ke Teks (SIC 8 Stage 3)
 
 Webcam membaca gesture alfabet BISINDO (A–E) sebagai 63 fitur landmark MediaPipe,
 diprediksi Random Forest, ditampilkan sebagai teks di dashboard Streamlit,
@@ -11,10 +11,10 @@ Model: `models/bisindo_rf.pkl` (accuracy 0,9500 — detail di `models/metrics.js
 
 ```bash
 uv sync
-uv run streamlit run src/tunanetra_iot/dashboard.py   # http://localhost:8501 — pilih Live Serial ESP32 (COM7)
-uv run python -m tunanetra_iot.infer                  # alternatif: window kamera + LED (Q berhenti)
-uv run python -m tunanetra_iot.train                  # opsional: latih ulang dari dataset
-uv run python -m tunanetra_iot.collect_all --n 100    # opsional: kumpul dataset ulang
+uv run streamlit run src/tunarungu_iot/dashboard.py   # http://localhost:8501 — pilih Live Serial ESP32 (COM7)
+uv run python -m tunarungu_iot.infer                  # alternatif: window kamera + LED (Q berhenti)
+uv run python -m tunarungu_iot.train                  # opsional: latih ulang dari dataset
+uv run python -m tunarungu_iot.collect_all --n 100    # opsional: kumpul dataset ulang
 # firmware: upload via PlatformIO dari folder firmware/ (port COM7)
 ```
 
@@ -22,7 +22,7 @@ uv run python -m tunanetra_iot.collect_all --n 100    # opsional: kumpul dataset
 
 ```
 data/bisindo_landmarks.csv   # dataset 500 baris
-src/tunanetra_iot/           # landmarks, collect, train, infer, dashboard
+src/tunarungu_iot/           # landmarks, collect, train, infer, dashboard
 models/                      # bisindo_rf.pkl + metrics.json
 firmware/src/main.cpp        # aktuator LED ESP32
 docs/foto_rangkaian.jpg      # foto hardware

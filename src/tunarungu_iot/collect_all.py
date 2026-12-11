@@ -1,6 +1,6 @@
 """Collect semua label dalam satu sesi webcam (countdown pergantian gesture otomatis).
 
-Pakai: uv run python -m tunanetra_iot.collect_all --n 150
+Pakai: uv run python -m tunarungu_iot.collect_all --n 150
 Untuk tiap label: window menampilkan countdown 5 detik (ganti gesture),
 lalu sampling sampai target tercapai atau timeout per label. Q = berhenti.
 """

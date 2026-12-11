@@ -1,6 +1,6 @@
 """Training scikit-learn: CSV landmark -> RandomForest -> model.pkl + metrics.json.
 
-Pakai: uv run python -m tunanetra_iot.train
+Pakai: uv run python -m tunarungu_iot.train
 Wajib rubrik: accuracy, precision, recall/F1, confusion matrix (dicetak).
 """
 

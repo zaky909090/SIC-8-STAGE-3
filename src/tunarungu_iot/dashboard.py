@@ -1,6 +1,6 @@
 """Dashboard Streamlit: feed kamera + teks prediksi + chart confidence + history.
 
-Pakai: uv run streamlit run src/tunanetra_iot/dashboard.py
+Pakai: uv run streamlit run src/tunarungu_iot/dashboard.py
 Wajib rubrik G: data real-time, hasil prediksi, >=1 chart, jalan tanpa MQTT
 (mode Simulasi untuk demo tanpa ESP32).
 """
@@ -16,7 +16,7 @@ import cv2
 import joblib
 import streamlit as st
 
-from tunanetra_iot.landmarks import create_landmarker, extract_features
+from tunarungu_iot.landmarks import create_landmarker, extract_features
 
 st.set_page_config(page_title="Tunarungu BISINDO", layout="wide")
 st.title("Tunarungu — Penerjemah BISINDO ke Teks")
@@ -32,8 +32,8 @@ bundle_p = Path(model_path)
 if not bundle_p.exists():
     st.warning(
         "Model belum ada. Jalankan collect (150 baris) lalu train dulu:\n"
-        "`uv run python -m tunanetra_iot.collect --label A --n 50` (ulangi B, C)\n"
-        "`uv run python -m tunanetra_iot.train`"
+        "`uv run python -m tunarungu_iot.collect --label A --n 50` (ulangi B, C)\n"
+        "`uv run python -m tunarungu_iot.train`"
     )
     st.stop()
 bundle = joblib.load(bundle_p)

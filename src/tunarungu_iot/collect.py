@@ -1,6 +1,6 @@
 """Kumpulkan dataset CSV landmark: webcam -> 63 fitur + label (1 baris = 1 gesture).
 
-Pakai: uv run python -m tunanetra_iot.collect --label A --n 50
+Pakai: uv run python -m tunarungu_iot.collect --label A --n 50
 Target rubrik: >=150 baris total, >=3 label (mis. 50x A + 50x B + 50x C).
 Gerakkan tangan perlahan selama collect agar variasi sudut/jarak masuk dataset.
 """

@@ -1,6 +1,6 @@
 """Live prediction: webcam -> model -> teks + kirim label ke ESP32 via Serial.
 
-Pakai: uv run python -m tunanetra_iot.infer [--port COM7] [--no-serial]
+Pakai: uv run python -m tunarungu_iot.infer [--port COM7] [--no-serial]
 Stabilisasi: majority vote 5 frame + ambang confidence 0.6.
 """
 
